@@ -15,7 +15,7 @@ description: |
 license: Apache-2.0
 grade: stable
 confinement: strict
-website: https://github.com/l0ng-ai/openidea
+website: https://openidea.sh/
 source-code:
   - https://github.com/l0ng-ai/openidea
   - https://github.com/sidalit/openidea-snap
