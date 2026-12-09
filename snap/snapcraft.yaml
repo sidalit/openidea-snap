@@ -43,6 +43,7 @@ apps:
       - home
       - network
       - network-bind
+      - network-status
       - removable-media
     environment:
       PATH: $SNAP/bin:$SNAP/usr/bin:$PATH
