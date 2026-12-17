@@ -38,7 +38,8 @@ apps:
   openidea:
     command: bin/openidea
     extensions: [gnome]
-    slots: [single-instance]
+    slots:
+      - single-instance
     plugs:
       - home
       - network
