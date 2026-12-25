@@ -5,13 +5,22 @@ title: OpenIDEA
 icon: snap/gui/openidea.png
 summary: A desktop IDE with code intelligence, Git and remote development
 description: |
-  OpenIDEA is a Rust and Tauri development environment with an IntelliJ-style
-  interface, multi-language code intelligence, an integrated terminal, Git,
-  database tools and remote development over SSH.
+  OpenIDEA is a development environment with an IntelliJ-style interface,
+  multi-language code intelligence, an integrated terminal, Git, database
+  tools and remote development over SSH.
 
-  This strictly confined snap can edit accessible projects and download
-  supported language tools. Host SDKs, coding agents and Docker integration
-  are unavailable. OpenIDEA is not affiliated with JetBrains.
+  **Getting started**
+
+  Open OpenIDEA from your application menu and open a project in your home
+  directory. Language servers and SDKs can be installed from the tool
+  settings.
+
+  **Access**
+
+  OpenIDEA can open projects in your home directory. SDKs, coding agents and
+  Docker installed on your system are not available to it.
+
+  OpenIDEA is not affiliated with JetBrains.
 license: Apache-2.0
 grade: stable
 confinement: strict
